@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="1200" height="48" role="img" aria-label="Terminal Statusline Footer (Dark)">
+  <defs>
+    <clipPath id="footClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="46.5" rx="8" ry="8"/>
+    </clipPath>
+    <style>
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.1s step-end infinite; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="1200" height="48" fill="#161B22"/>
+
+    <!-- Left pill: NORMAL badge -->
+    <rect x="0" y="0" width="90" height="48" fill="#58A6FF"/>
+    <text x="45" y="28.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" letter-spacing="0.8" fill="#0D1117">NORMAL</text>
+
+    <!-- Path -->
+    <text x="108" y="28.5" class="mono" font-size="12" fill="#E6EDF3">dalvyn@unhas<tspan fill="#8B949E">:~/profile</tspan></text>
+
+    <!-- Center status message -->
+    <text x="615" y="28.5" text-anchor="middle" class="mono" font-size="12" fill="#8B949E">
+      <tspan fill="#3FB950">exit 0</tspan>  &#183;  open for internships, freelance &amp; collaborations
+    </text>
+
+    <!-- Right encoding/location + cursor -->
+    <text x="1164" y="28.5" text-anchor="end" class="mono" font-size="11.5" fill="#8B949E">utf-8  &#183;  makassar, id</text>
+    <rect class="cursor" x="1174" y="17" width="8" height="14" fill="#3FB950"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="46.5" rx="8" ry="8" fill="none" stroke="#30363D" stroke-width="1.5"/>
+</svg>
