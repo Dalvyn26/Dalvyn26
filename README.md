@@ -19,7 +19,6 @@
     <a href="https://www.linkedin.com/in/dalvyn-suhada-4a1aa030b"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" /></a>
     <a href="https://Dalvyn26.github.io"><img src="https://img.shields.io/badge/Blog-21262D?style=flat-square&logo=googlechrome&logoColor=E6EDF3" alt="Blog" /></a>
     <a href="https://www.instagram.com/dalvyn_0/"><img src="https://img.shields.io/badge/Instagram-21262D?style=flat-square&logo=instagram&logoColor=F778BA" alt="Instagram" /></a>
-    <a href="https://x.com/ds020102"><img src="https://img.shields.io/badge/X-21262D?style=flat-square&logo=x&logoColor=E6EDF3" alt="X" /></a>
     <a href="mailto:suhada.dalvyn@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=flat-square&logo=gmail&logoColor=3FB950" alt="Email" /></a>
     <img src="https://komarev.com/ghpvc/?username=Dalvyn26&label=views&color=0969da&style=flat-square" alt="Profile Views" />
   </p>
